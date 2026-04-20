@@ -1,0 +1,66 @@
+{
+  "_instructions": "Fill in your family details below. Child IDs (child_001 etc.) are referenced throughout master.json — keep them consistent once set. Remove the _instructions field when done.",
+  "family": "[FAMILY SURNAME]",
+  "timezone": "[IANA TIMEZONE — e.g. Asia/Ho_Chi_Minh, Asia/Singapore, Asia/Bangkok]",
+  "school": "[FULL SCHOOL NAME]",
+  "school_abbreviation": "[SHORT NAME — e.g. ISHCMC, BIS, TIS]",
+  "school_email_domains": ["[school.edu.vn]", "[optional second domain]"],
+  "digest_preferences": {
+    "morning_sync_time": "06:30",
+    "weekly_digest_day": "Friday",
+    "weekly_digest_time": "15:00",
+    "alert_immediately": ["school_closure", "medical", "transport_change", "overdue_action"]
+  },
+  "children": [
+    {
+      "id": "child_001",
+      "full_name": "[Child's full legal name]",
+      "preferred_name": "[Name used day-to-day]",
+      "grade": "[NUMBER — e.g. 5]",
+      "division": "[Primary OR Secondary]",
+      "homeroom": "[Homeroom class code if known — else leave blank]",
+      "homeroom_teacher": "[Teacher name if known — else leave blank]",
+      "activities": [
+        {
+          "name": "[Activity name — e.g. Swimming Squad]",
+          "type": "[school_sport OR club OR asa]",
+          "sport": "[sport name if applicable — else omit field]",
+          "standing_schedule": [
+            {
+              "day": "[Monday / Tuesday / etc.]",
+              "time_start": "[HH:MM — 24h]",
+              "time_end": "[HH:MM — 24h]",
+              "location": "[Location name]",
+              "notes": "[Any notes — e.g. confirm exact time]"
+            }
+          ]
+        }
+      ],
+      "transport": {
+        "mode": "[bus OR walk OR pickup OR taxi]",
+        "route": "[Bus route name/number if applicable]",
+        "bus_id": "[Bus ID if applicable]",
+        "departure_time": "[Departure time if applicable]",
+        "stop": "[Bus stop name/location if applicable]"
+      }
+    },
+    {
+      "id": "child_002",
+      "full_name": "[Child's full legal name]",
+      "preferred_name": "[Name used day-to-day]",
+      "grade": "[NUMBER]",
+      "division": "[Primary OR Secondary]",
+      "homeroom": "",
+      "homeroom_teacher": "",
+      "activities": [],
+      "transport": {
+        "mode": "[bus OR walk OR pickup OR taxi]",
+        "route": "",
+        "bus_id": "",
+        "departure_time": "",
+        "stop": ""
+      }
+    }
+  ],
+  "_note": "Add or remove child objects as needed. Keep child IDs consistent — they are used as foreign keys in master.json."
+}

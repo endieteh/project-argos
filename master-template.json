@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "file_type": "school_master",
+    "_instructions": "Replace the placeholder values in meta. Do not edit anything else — Argos writes to this file during syncs. Remove the _instructions field when done.",
+    "family": "[FAMILY SURNAME]",
+    "school": "[FULL SCHOOL NAME]",
+    "school_abbreviation": "[ABBREVIATION]",
+    "school_year": "[e.g. 2025-26]",
+    "last_synced": null
+  },
+  "children": [
+    {
+      "_instructions": "Copy your child IDs and names from family-profile.json. Keep IDs consistent.",
+      "id": "child_001",
+      "name": "[Full name]",
+      "grade": "[Grade]",
+      "division": "[Primary / Secondary]"
+    }
+  ],
+  "calendar": [],
+  "action_items": [],
+  "announcements": [],
+  "academic_feedback": [],
+  "activities": [],
+  "transport": [],
+  "flags": []
+}

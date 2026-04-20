@@ -1,0 +1,63 @@
+# ============================================================
+# Project Argos — .gitignore
+#
+# This file prevents your personal family data and credentials
+# from being accidentally committed to your GitHub repository.
+#
+# Place this file at the ROOT of your Argos folder (not inside
+# a subfolder) when setting up your GitHub repo.
+# ============================================================
+
+# ── Personal config files (generated from templates during setup) ──
+argos-brief.md
+family-profile.json
+sources.json
+credentials.md
+
+# ── Live data store (written by Argos during syncs) ──
+master.json
+window.json
+
+# ── Secrets ──
+.discord_token
+*.token
+*.secret
+
+# ── Logs and temp files ──
+logs/
+sources/
+*.log
+
+# ── Cowork internals ──
+.claude/
+.auto-memory/
+.cowork-lib/
+
+# ── macOS system files ──
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Editor and IDE files ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── What IS included (kept for reference) ──
+# README.md                     ← GitHub landing page
+# .gitignore                    ← This file
+# SETUP-GUIDE.md                ← Setup reference
+# FIRST-RUN-PROMPT.md           ← Guided setup wizard
+# project-instructions.md       ← Cowork project instructions text
+# argos-brief-template.md       ← Brief template (generic, no personal data)
+# family-profile-template.json  ← Family profile template
+# sources-template.json         ← Platform registry template
+# master-template.json          ← Empty data store
+# window-template.json          ← Empty window store
+# credentials-template.md       ← Credentials template (blank)
+# scheduled-tasks.md            ← Scheduled task configuration
+# dispatch-commands.md          ← Phone command reference
+# send_discord_dm.sh            ← Discord delivery script (with placeholder IDs)

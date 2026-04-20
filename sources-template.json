@@ -1,0 +1,75 @@
+{
+  "_instructions": "This is your platform registry. Each entry tells Argos how to access a school platform. Set computer_use: true for any portal requiring login via the browser. Remove the _instructions field when done.",
+  "last_updated": null,
+  "_note": "Common school platform types are pre-filled below as examples. Edit, add, or remove entries to match your school. The 'id' field is referenced in master.json source logs — keep it consistent.",
+  "platforms": [
+    {
+      "id": "gmail",
+      "name": "School Email (Gmail)",
+      "type": "email",
+      "connector": "gmail",
+      "computer_use": false,
+      "filter_domains": ["[school.edu.xx — replace with your school email domain]"],
+      "last_checked": null,
+      "last_error": null,
+      "notes": "Uses the Gmail MCP connector — no password needed here. Authenticate via Cowork settings."
+    },
+    {
+      "id": "school_portal",
+      "name": "[Portal name — e.g. SEQTA Engage / ManageBac / iSAMS / PowerSchool]",
+      "type": "portal",
+      "url": "https://[your-portal-url]",
+      "computer_use": true,
+      "credential_keychain": "argos-portal",
+      "check_paths": ["/"],
+      "last_checked": null,
+      "last_error": null,
+      "notes": "[Notes on this platform — e.g. login method, known issues, what to check]"
+    },
+    {
+      "id": "parent_app",
+      "name": "[Parent app name — e.g. Toddle / Seesaw / ClassDojo / Managebac]",
+      "type": "portal",
+      "url": "https://[parent-app-url]",
+      "computer_use": true,
+      "credential_keychain": "argos-parentapp",
+      "check_paths": ["/"],
+      "last_checked": null,
+      "last_error": null,
+      "notes": "[Notes on this platform]"
+    },
+    {
+      "id": "activities_platform",
+      "name": "[Activities platform — e.g. SchoolsBuddy / iSAMS Activities]",
+      "type": "activities",
+      "url": "https://[activities-url]",
+      "computer_use": true,
+      "credential_keychain": "argos-activities",
+      "last_checked": null,
+      "last_error": null,
+      "notes": "[Notes — e.g. also handles transport bookings and fee payments]"
+    },
+    {
+      "id": "school_news",
+      "name": "[School news site — e.g. school blog, weekly newsletter, news hub]",
+      "type": "website",
+      "url": "https://[school-news-url]",
+      "computer_use": true,
+      "credential_keychain": null,
+      "last_checked": null,
+      "last_error": null,
+      "notes": "Public site — no login required. Computer use needed if site uses dynamic rendering (e.g. Wix, Squarespace)."
+    },
+    {
+      "id": "school_calendar",
+      "name": "School Website Calendar",
+      "type": "website",
+      "url": "https://[school-website]/calendar",
+      "computer_use": true,
+      "credential_keychain": null,
+      "last_checked": null,
+      "last_error": null,
+      "notes": "Public school calendar — verify URL from school website."
+    }
+  ]
+}
